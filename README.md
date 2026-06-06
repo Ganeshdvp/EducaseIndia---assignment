@@ -10,3 +10,6 @@
 - created create account page
 - created login page
 - created account page
+
+# To run the Project
+- npm run dev
